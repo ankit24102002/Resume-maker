@@ -19,3 +19,7 @@ Thumbs.db
 
 # editor directories
 .vscode/settings.json
+
+# Claude Code project instructions (local tooling only)
+CLAUDE.md
+.claude/
